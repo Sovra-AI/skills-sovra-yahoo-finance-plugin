@@ -1,0 +1,4 @@
+{
+  "name": "skills-sovra-yahoo-finance-plugin",
+  "description": "Read market-data availability and check historical Yahoo Finance CSV data you provide. Automatic Yahoo prices require authorized provider access."
+}
